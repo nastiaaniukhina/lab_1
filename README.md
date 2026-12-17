@@ -80,4 +80,4 @@
 
 Скріншот з результатом гри:
 
-![Результат гри Cantunsee](images/cantunsee.png)
+![Результат гри Cantunsee](cantunsee.png)
